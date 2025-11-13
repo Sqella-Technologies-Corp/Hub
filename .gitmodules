@@ -1,0 +1,9 @@
+[submodule "seller"]
+	path = seller
+	url = git@github.com:Sqella-Technologies-Corp/Seller.git
+[submodule "buyer"]
+	path = buyer
+	url = git@github.com:Sqella-Technologies-Corp/Buyer.git
+[submodule "backend"]
+	path = backend
+	url = git@github.com:Sqella-Technologies-Corp/Backend.git
